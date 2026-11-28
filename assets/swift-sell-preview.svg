@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Swift Sell project preview</title>
+  <desc id="desc">Stylized storefront dashboard preview graphic for Swift Sell.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#122034"/>
+      <stop offset="100%" stop-color="#0b1322"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d6ff52"/>
+      <stop offset="100%" stop-color="#8fd928"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#87a0c8">
+    <path d="M0 100h1280M0 180h1280M0 260h1280M0 340h1280M0 420h1280M0 500h1280M0 580h1280"/>
+    <path d="M120 0v720M260 0v720M400 0v720M540 0v720M680 0v720M820 0v720M960 0v720M1100 0v720"/>
+  </g>
+  <rect x="82" y="66" width="1116" height="588" rx="22" fill="#0f1a2b" stroke="#2a3a52"/>
+  <rect x="82" y="66" width="1116" height="70" rx="22" fill="#121f34" stroke="#2a3a52"/>
+  <circle cx="120" cy="101" r="8" fill="#ff6d6d"/>
+  <circle cx="145" cy="101" r="8" fill="#ffd66d"/>
+  <circle cx="170" cy="101" r="8" fill="#71df8b"/>
+  <text x="220" y="108" fill="#eaf1ff" font-size="28" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Swift Sell</text>
+  <rect x="910" y="82" width="250" height="38" rx="19" fill="#192944" stroke="#324362"/>
+  <text x="935" y="107" fill="#d3ddf4" font-size="17" font-family="Segoe UI, Arial, sans-serif">Storefront Overview</text>
+
+  <rect x="120" y="170" width="520" height="210" rx="16" fill="#14253f" stroke="#324a70"/>
+  <text x="152" y="215" fill="#dce8ff" font-size="32" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Sell products faster.</text>
+  <text x="152" y="255" fill="#9eb2d1" font-size="22" font-family="Segoe UI, Arial, sans-serif">Catalog, inventory, and checkout in one workflow.</text>
+  <rect x="152" y="290" width="210" height="52" rx="26" fill="url(#accent)"/>
+  <text x="197" y="324" fill="#13210a" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Start selling</text>
+
+  <rect x="670" y="170" width="470" height="390" rx="16" fill="#132239" stroke="#324a70"/>
+  <text x="700" y="210" fill="#dce8ff" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Daily performance</text>
+  <rect x="700" y="235" width="120" height="10" rx="5" fill="#516a8e"/>
+  <g fill="#d6ff52">
+    <rect x="715" y="405" width="58" height="118" rx="10"/>
+    <rect x="800" y="355" width="58" height="168" rx="10"/>
+    <rect x="885" y="310" width="58" height="213" rx="10"/>
+    <rect x="970" y="268" width="58" height="255" rx="10"/>
+  </g>
+  <path d="M715 370L800 330L885 285L970 240L1028 210" stroke="#7ab4ff" stroke-width="6" fill="none"/>
+  <circle cx="1028" cy="210" r="9" fill="#7ab4ff"/>
+
+  <rect x="120" y="410" width="520" height="150" rx="16" fill="#122036" stroke="#2f4569"/>
+  <text x="152" y="453" fill="#dce8ff" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Fast checkout flow</text>
+  <text x="152" y="488" fill="#9eb2d1" font-size="20" font-family="Segoe UI, Arial, sans-serif">Designed to reduce friction from product to payment.</text>
+  <rect x="152" y="512" width="300" height="14" rx="7" fill="#344c72"/>
+</svg>
