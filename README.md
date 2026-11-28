@@ -1,41 +1,42 @@
-
-
 <div align="center">
-  <h2>👋 Hi, I'm <a href="https://github.com/skitzofrenzy">Skitzofrenzy</a></h2>
-  <h3>Full Stack Developer | AI & Cloud Computing Enthusiast | Security Advocate</h3>
-  <img src="https://github.com/skitzofrenzy/skitzofrenzy/blob/main/Animation.gif" alt="Cat Banner" width="50"/>
-</div> 
+  <img src="Animation.gif" alt="Skitzofrenzy animated avatar" width="72">
+  <h1>Skitzofrenzy</h1>
+  <p><strong>Full stack developer focused on secure applications, automation, and useful digital products.</strong></p>
+</div>
 
+## About
 
-## About Me
+I build and manage applications from interface to infrastructure. My work combines frontend craft with dependable backend systems, data workflows, operational security, and practical engineering leadership.
 
-I'm a driven and passionate Full Stack Developer with extensive experience in building and managing complex web applications. My journey has led me to work with cutting-edge technologies like React, Node.js, and Python, where I've successfully delivered several custom projects. I thrive on solving challenging problems and continuously seek opportunities to contribute to open-source projects.
+I have delivered software in financial and enterprise environments where correctness, maintainability, and trust are core requirements.
 
-Working in the financial sector, I gained valuable experience by ensuring that all projects met high security standards. My role involved overseeing projects from start to finish, utilizing modern tools and frameworks such as Docker, Ubuntu, and Laravel.
+## Skills
 
-## 🔧 Skills & Technologies
-
-- **Languages:** JavaScript, Python, Java
-- **Frontend:** React, Vue.js, HTML, CSS, Sass, Tailwind, Bootstrap, Material Design
+- **Languages:** JavaScript, Python, Java, Kotlin
+- **Frontend:** React, Vue.js, HTML, CSS, Sass, Tailwind, Bootstrap, Compose
 - **Backend:** Node.js, Express, Django, Laravel, Phalcon
-- **Databases:** MySQL, MongoDB
-- **Tools:** Git, Docker, VS Code, Metabase, Balto
-- **Other Skills:** Application Security, Server Management, Team Leadership
+- **Data:** MySQL, MongoDB, reporting, data automation
+- **Platform:** Git, Docker, Linux, server management
+- **Engineering:** Application security, APIs, automation, technical leadership
 
-## 💻 Projects
+## Featured project
 
-- **[MyPandasReportHub](https://github.com/skitzofrenzy/MyPandasReportHub):** A versatile Excel report generator built with Python and Pandas, designed to streamline data reporting processes.
-- **[Service Outage Monitor](https://github.com/skitzofrenzy/service-outage-monitor):** Automated utility outage monitor that: - Scrapes utility/ISP outage pages on a schedule.
-- **[Loan Amortization Calculator](https://skitzofrenzy.github.io/LoanAmortizationCalculator/):** The Loan Amortization Calculator is a user-friendly web application designed to help users calculate and visualize their loan repayment schedules.
-- **CMS App:** A comprehensive CMS solution for managing inventory, tracking sales, invoicing, analytics, managing customers, and payment plans. Built with React and Laravel, this project integrates modern security practices suitable for the financial industry.
+### [Swift Sell](https://swift-sell.com)
 
-## 🌟 Achievements
+A commerce-focused web platform for faster product listing, storefront management, and streamlined online selling workflows.
 
-- Led a development team, successfully delivering multiple custom projects while adhering to high security standards.
-- Created a custom CMS application that enhanced business operations through the automation of sales tracking and customer management.
-- Recently began contributing to open-source projects, building on extensive experience gained through work on various internal projects.
-- Completed over 10 projects across various domains, consistently meeting project goals and client expectations.
+### [Runout](https://github.com/skitzofrenzy/Runout)
 
----
+An open-source pool and snooker trainer that combines photo-assisted table detection, shot physics, calibration, and multi-shot position planning. Built with Kotlin Multiplatform and Compose Multiplatform for Android and iOS, it is currently in development and has not yet been released.
 
-*Thanks for visiting! Feel free to reach out to me for collaboration or just to say hi!*
+## Selected projects
+
+- **[MyPandasReportHub](https://github.com/skitzofrenzy/MyPandasReportHub):** Python and Pandas tooling for repeatable Excel reporting.
+- **[Service Outage Monitor](https://github.com/skitzofrenzy/service-outage-monitor):** Scheduled checks for utility and internet service outage updates.
+- **[Loan Amortization Calculator](https://skitzofrenzy.github.io/LoanAmortizationCalculator/):** A responsive calculator for exploring repayment schedules and financing costs.
+
+## Portfolio
+
+The portfolio in this repository is deployed as a static GitHub Pages site from the `main` branch.
+
+Visit [GitHub](https://github.com/skitzofrenzy) for additional repositories and recent work.
